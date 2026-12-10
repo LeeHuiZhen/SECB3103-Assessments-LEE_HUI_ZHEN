@@ -1,0 +1,430 @@
+{
+  "seed": "GSK3B",
+  "retrieval_date": "2026-12-09",
+  "num_nodes": 21,
+  "num_edges": 78,
+  "edges": [
+    {
+      "source": "DVL2",
+      "target": "CSNK1A1",
+      "weight": 0.726
+    },
+    {
+      "source": "DVL2",
+      "target": "AXIN2",
+      "weight": 0.943
+    },
+    {
+      "source": "DVL2",
+      "target": "CTNNB1",
+      "weight": 0.959
+    },
+    {
+      "source": "DVL2",
+      "target": "GSK3B",
+      "weight": 0.991
+    },
+    {
+      "source": "DVL2",
+      "target": "AXIN1",
+      "weight": 0.999
+    },
+    {
+      "source": "DVL2",
+      "target": "DVL1",
+      "weight": 0.999
+    },
+    {
+      "source": "CSNK1A1",
+      "target": "GSK3A",
+      "weight": 0.951
+    },
+    {
+      "source": "CSNK1A1",
+      "target": "PRKACA",
+      "weight": 0.761
+    },
+    {
+      "source": "CSNK1A1",
+      "target": "DVL1",
+      "weight": 0.852
+    },
+    {
+      "source": "CSNK1A1",
+      "target": "MAPT",
+      "weight": 0.964
+    },
+    {
+      "source": "CSNK1A1",
+      "target": "AXIN2",
+      "weight": 0.969
+    },
+    {
+      "source": "CSNK1A1",
+      "target": "GSK3B",
+      "weight": 0.997
+    },
+    {
+      "source": "CSNK1A1",
+      "target": "AXIN1",
+      "weight": 0.999
+    },
+    {
+      "source": "CSNK1A1",
+      "target": "CTNNB1",
+      "weight": 0.999
+    },
+    {
+      "source": "AXIN2",
+      "target": "GSK3A",
+      "weight": 0.997
+    },
+    {
+      "source": "AXIN2",
+      "target": "CCND1",
+      "weight": 0.814
+    },
+    {
+      "source": "AXIN2",
+      "target": "AXIN1",
+      "weight": 0.995
+    },
+    {
+      "source": "AXIN2",
+      "target": "MYC",
+      "weight": 0.847
+    },
+    {
+      "source": "AXIN2",
+      "target": "DVL1",
+      "weight": 0.979
+    },
+    {
+      "source": "AXIN2",
+      "target": "GSK3B",
+      "weight": 0.999
+    },
+    {
+      "source": "AXIN2",
+      "target": "CTNNB1",
+      "weight": 0.999
+    },
+    {
+      "source": "CTNNB1",
+      "target": "GSK3A",
+      "weight": 0.999
+    },
+    {
+      "source": "CTNNB1",
+      "target": "CCND1",
+      "weight": 0.992
+    },
+    {
+      "source": "CTNNB1",
+      "target": "AXIN1",
+      "weight": 0.999
+    },
+    {
+      "source": "CTNNB1",
+      "target": "PRKACA",
+      "weight": 0.976
+    },
+    {
+      "source": "CTNNB1",
+      "target": "GSK3B",
+      "weight": 0.999
+    },
+    {
+      "source": "CTNNB1",
+      "target": "PSEN1",
+      "weight": 0.999
+    },
+    {
+      "source": "CTNNB1",
+      "target": "MAPT",
+      "weight": 0.802
+    },
+    {
+      "source": "CTNNB1",
+      "target": "DVL1",
+      "weight": 0.996
+    },
+    {
+      "source": "CTNNB1",
+      "target": "NFE2L2",
+      "weight": 0.791
+    },
+    {
+      "source": "CTNNB1",
+      "target": "CREB1",
+      "weight": 0.99
+    },
+    {
+      "source": "CTNNB1",
+      "target": "TRAF6",
+      "weight": 0.886
+    },
+    {
+      "source": "CTNNB1",
+      "target": "AKT1",
+      "weight": 0.998
+    },
+    {
+      "source": "CTNNB1",
+      "target": "MYC",
+      "weight": 0.999
+    },
+    {
+      "source": "GSK3B",
+      "target": "GSK3A",
+      "weight": 0.999
+    },
+    {
+      "source": "GSK3B",
+      "target": "CCND1",
+      "weight": 0.994
+    },
+    {
+      "source": "GSK3B",
+      "target": "AXIN1",
+      "weight": 0.999
+    },
+    {
+      "source": "GSK3B",
+      "target": "PRUNE1",
+      "weight": 0.996
+    },
+    {
+      "source": "GSK3B",
+      "target": "PRKACA",
+      "weight": 0.993
+    },
+    {
+      "source": "GSK3B",
+      "target": "GYS1",
+      "weight": 0.999
+    },
+    {
+      "source": "GSK3B",
+      "target": "NFE2L2",
+      "weight": 0.991
+    },
+    {
+      "source": "GSK3B",
+      "target": "CREB1",
+      "weight": 0.991
+    },
+    {
+      "source": "GSK3B",
+      "target": "DPYSL2",
+      "weight": 0.993
+    },
+    {
+      "source": "GSK3B",
+      "target": "DVL1",
+      "weight": 0.997
+    },
+    {
+      "source": "GSK3B",
+      "target": "TRAF6",
+      "weight": 0.998
+    },
+    {
+      "source": "GSK3B",
+      "target": "PSEN1",
+      "weight": 0.999
+    },
+    {
+      "source": "GSK3B",
+      "target": "MAPT",
+      "weight": 0.999
+    },
+    {
+      "source": "GSK3B",
+      "target": "GSKIP",
+      "weight": 0.999
+    },
+    {
+      "source": "GSK3B",
+      "target": "AKT1",
+      "weight": 0.999
+    },
+    {
+      "source": "GSK3B",
+      "target": "MYC",
+      "weight": 0.999
+    },
+    {
+      "source": "AXIN1",
+      "target": "GSK3A",
+      "weight": 0.999
+    },
+    {
+      "source": "AXIN1",
+      "target": "CCND1",
+      "weight": 0.813
+    },
+    {
+      "source": "AXIN1",
+      "target": "MYC",
+      "weight": 0.845
+    },
+    {
+      "source": "AXIN1",
+      "target": "AKT1",
+      "weight": 0.878
+    },
+    {
+      "source": "AXIN1",
+      "target": "DVL1",
+      "weight": 0.999
+    },
+    {
+      "source": "GSK3A",
+      "target": "CREB1",
+      "weight": 0.722
+    },
+    {
+      "source": "GSK3A",
+      "target": "GYS1",
+      "weight": 0.774
+    },
+    {
+      "source": "GSK3A",
+      "target": "PRKACA",
+      "weight": 0.852
+    },
+    {
+      "source": "GSK3A",
+      "target": "PRUNE1",
+      "weight": 0.965
+    },
+    {
+      "source": "GSK3A",
+      "target": "MAPT",
+      "weight": 0.997
+    },
+    {
+      "source": "GSK3A",
+      "target": "GSKIP",
+      "weight": 0.999
+    },
+    {
+      "source": "GSK3A",
+      "target": "AKT1",
+      "weight": 0.999
+    },
+    {
+      "source": "CREB1",
+      "target": "CCND1",
+      "weight": 0.927
+    },
+    {
+      "source": "CREB1",
+      "target": "PRKACA",
+      "weight": 0.999
+    },
+    {
+      "source": "CREB1",
+      "target": "AKT1",
+      "weight": 0.987
+    },
+    {
+      "source": "GYS1",
+      "target": "PRKACA",
+      "weight": 0.967
+    },
+    {
+      "source": "PRKACA",
+      "target": "PSEN1",
+      "weight": 0.966
+    },
+    {
+      "source": "PRKACA",
+      "target": "MAPT",
+      "weight": 0.999
+    },
+    {
+      "source": "MAPT",
+      "target": "PSEN1",
+      "weight": 0.962
+    },
+    {
+      "source": "MAPT",
+      "target": "DPYSL2",
+      "weight": 0.813
+    },
+    {
+      "source": "MAPT",
+      "target": "AKT1",
+      "weight": 0.988
+    },
+    {
+      "source": "AKT1",
+      "target": "CCND1",
+      "weight": 0.93
+    },
+    {
+      "source": "AKT1",
+      "target": "NFE2L2",
+      "weight": 0.908
+    },
+    {
+      "source": "AKT1",
+      "target": "TRAF6",
+      "weight": 0.999
+    },
+    {
+      "source": "AKT1",
+      "target": "MYC",
+      "weight": 0.958
+    },
+    {
+      "source": "CCND1",
+      "target": "MYC",
+      "weight": 0.985
+    },
+    {
+      "source": "MYC",
+      "target": "NFE2L2",
+      "weight": 0.976
+    },
+    {
+      "source": "PSEN1",
+      "target": "TRAF6",
+      "weight": 0.988
+    }
+  ],
+  "correlations": {
+    "Degree": {
+      "pearson_r": 0.3399002828022087,
+      "pearson_p": 0.13167162650410155,
+      "spearman_rho": 0.28758002062415544,
+      "spearman_p": 0.2062051654679336
+    },
+    "Betweenness": {
+      "pearson_r": 0.3228646435812866,
+      "pearson_p": 0.1534303713146468,
+      "spearman_rho": 0.24607394339866842,
+      "spearman_p": 0.282264749666934
+    },
+    "Closeness": {
+      "pearson_r": 0.34814512484624255,
+      "pearson_p": 0.1219704929527084,
+      "spearman_rho": 0.28758002062415544,
+      "spearman_p": 0.2062051654679336
+    },
+    "Eigenvector": {
+      "pearson_r": 0.30098631632834016,
+      "pearson_p": 0.18489692666086435,
+      "spearman_rho": 0.2566602231224148,
+      "spearman_p": 0.26140039903072276
+    },
+    "PageRank": {
+      "pearson_r": 0.3405718225859458,
+      "pearson_p": 0.13086155951137696,
+      "spearman_rho": 0.2545454545454545,
+      "spearman_p": 0.26548784934396497
+    }
+  }
+}
