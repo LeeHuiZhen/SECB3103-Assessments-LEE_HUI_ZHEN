@@ -20,13 +20,18 @@ st.markdown(
 <style>
 .flip-grid {{
     display: grid;
-    grid-template-columns: repeat(3, 1fr);
+    grid-template-columns: repeat(2, 1fr);
     gap: 1.25rem;
     margin-top: 0.75rem;
 }}
+@media (max-width: 768px) {{
+    .flip-grid {{
+        grid-template-columns: 1fr;
+    }}
+}}
 .flip-card {{
     background-color: transparent;
-    height: 270px;
+    height: 255px;
     perspective: 1200px;
 }}
 .flip-card-inner {{
@@ -195,6 +200,31 @@ st.markdown(
           </p>
         </div>
         <a class="flip-btn" href="/assignment1-LEE_HUI_ZHEN" target="_self">Open Assignment 1 →</a>
+      </div>
+    </div>
+  </div>
+
+  <div class="flip-card">
+    <div class="flip-card-inner">
+      <div class="flip-front">
+        <div>
+          <div style="font-size:1.85rem;">🔎</div>
+          <div class="flip-title">Lab: Sequence Matching</div>
+          <div class="flip-sub">Exact Read Mapping to Phage Genomes</div>
+          <div class="flip-desc">Fetch NCBI genomes and match FASTQ reads on both strands with Naive and Boyer-Moore.</div>
+        </div>
+        <span class="flip-tag">NCBI E-utilities · Boyer-Moore</span>
+      </div>
+      <div class="flip-back">
+        <div>
+          <div class="flip-back-title">🔎 Sequence Matching Highlights</div>
+          <p style="font-size:0.88rem;line-height:1.58;color:rgba(255,255,255,0.95);margin:0;">
+            • Live <code>fetch_genome()</code> for lambda &amp; phiX174<br>
+            • Pure-Python <code>naive()</code>, <code>boyer_moore()</code> &amp; <code>revcomp()</code><br>
+            • Read alignment view, timings &amp; CSV report
+          </p>
+        </div>
+        <a class="flip-btn" href="/sequence_matching-LEE_HUI_ZHEN" target="_self">Open Sequence Matching →</a>
       </div>
     </div>
   </div>
